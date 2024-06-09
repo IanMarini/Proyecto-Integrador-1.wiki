@@ -22,34 +22,35 @@
 
 De acuerdo a los derechos de autor y de propiedad intelectual, se debe realizar: 
 
-Registro del programa: Registrar el software en la Dirección Nacional del Derecho de Autor  para obtener protección legal.
-Documentación legal: Presentar documentación que demuestre la autoría y propiedad del software, incluyendo contratos y registros de versiones.
+* Registro del programa: Registrar el software en la Dirección Nacional del Derecho de Autor  para obtener protección legal.
+* Documentación legal: Presentar documentación que demuestre la autoría y propiedad del software, incluyendo contratos y registros de versiones.
 
-Preparación de documentación:
-Descripción detallada: Incluir una descripción detallada del software y su funcionalidad.
-Código fuente: Proveer una copia del código fuente bien documentada.
+* Preparación de documentación:
+ Descripción detallada: Incluir una descripción detallada del software y su funcionalidad.
+ Código fuente: Proveer una copia del código fuente bien documentada.
 
-Solicitud de registro:
-Formulario de solicitud: Completar el formulario de solicitud.
-Presentación de documentos: Entregar el formulario y documentación necesaria de manera presencial o en línea.
+* Solicitud de registro:
+ Formulario de solicitud: Completar el formulario de solicitud.
+ Presentación de documentos: Entregar el formulario y documentación necesaria de manera presencial o en línea.
 
-Abono de tasas: 
-Realizar el pago correspondiente a las tasas de registro.
+* Abono de tasas: 
+ Realizar el pago correspondiente a las tasas de registro.
 
-Certificado de registro: 
-Recibir el certificado de registro que otorga protección legal al software.
+* Certificado de registro: 
+ Recibir el certificado de registro que otorga protección legal al software.
 
 ### 2. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.
 
 Las obras están protegidas desde el momento de su creación sin ningún otro requisito. Sin embargo, se recomienda registrar la obra en la Dirección Nacional del Derecho de Autor, lo cual le confiere al autor la titularidad y propiedad sobre sus derechos intelectuales. Desde dicho momento el código programado esta protegido por la ley de Propiedad Intelectual.
 Como titular de la obra se pueden tomar diferentes medidas legales en caso de infracción como:
-Solicitar medidas cautelares para prevenir el uso no autorizado del software.
-Demandar compensación económica por daños y perjuicios.
-Iniciar acciones penales en caso de que la infracción constituya un delito.
+* Solicitar medidas cautelares para prevenir el uso no autorizado del software.
+* Demandar compensación económica por daños y perjuicios.
+* Iniciar acciones penales en caso de que la infracción constituya un delito.
 
 ### 3. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
 En la empresa hemos descubierto que uno de los empleados ha estado utilizando el código con fines personales a nivel internacional, por lo tanto con mi socio decidimos tomar cartas en el asunto y suspendimos al empleado hasta que finalice la investigación. 
+
 Como el uso fue realizado a nivel internacional, nuestro fundamento legal ha sido el convenio de Budapest. El cual, facilita la cooperación internacional para combatir delitos informáticos, incluyendo la protección de la propiedad intelectual. 
 Dicho convenio nos remite a nuestro derecho interno, es decir, que iniciamos acciones legales aquí en Córdoba, Argentina donde se cometió la infracción. Nuestro abogado ha utilizado la legislación local como la Ley 11.723 y los tratados internacionales para reclamar por nuestros derechos de propiedad intelectual y solicitar las compensaciones respectivas.
 
@@ -67,17 +68,22 @@ Así mismo, los socios presentamos una denuncia formal antes las autoridades loc
 ### 5. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales
 
 De acuerdo a la ley de protección de datos personales requerimos:
-Consentimiento Informado: Obtener el consentimiento explícito e informado de los usuarios antes de recolectar y procesar sus datos personales, especificando claramente los fines de uso.
-Derechos ARCO: Garantizar a los usuarios el derecho a Acceso, Rectificación, Cancelación y Oposición respecto a sus datos personales.
-Medidas de Seguridad: Implementar medidas técnicas y organizativas adecuadas para proteger los datos personales contra accesos no autorizados, pérdidas, alteraciones o divulgaciones no autorizadas.
+
+* Consentimiento Informado: Obtener el consentimiento explícito e informado de los usuarios antes de recolectar y procesar sus datos personales, especificando claramente los fines de uso.
+
+* Derechos ARCO: Garantizar a los usuarios el derecho a Acceso, Rectificación, Cancelación y Oposición respecto a sus datos personales.
+
+* Medidas de Seguridad: Implementar medidas técnicas y organizativas adecuadas para proteger los datos personales contra accesos no autorizados, pérdidas, alteraciones o divulgaciones no autorizadas.
 Confidencialidad: Firmar acuerdos de confidencialidad con empleados y terceros con acceso a datos personales.
 
 Para lograr la seguridad de la información que utilizamos en la empresa realizamos:
 
-Controles de Acceso: Autenticación robusta y controles de acceso basados en roles para proteger los datos sensibles.
-Cifrado: Implementar cifrado de datos en tránsito.
-Auditorías y Monitoreo: Realizar auditorías periódicas y monitorear continuamente los sistemas para detectar y responder a incidentes de seguridad.
-Plan de Respuesta a Incidentes: Desarrollamos un plan de respuesta para manejar incidentes de seguridad de manera eficiente.  Medidas a tomar: El usuario fuera de horario de trabajo no tendrá acceso a información sensible de la empresa. 
+* Controles de Acceso: Autenticación robusta y controles de acceso basados en roles para proteger los datos sensibles.
+* Cifrado: Implementar cifrado de datos en tránsito.
+* Auditorías y Monitoreo: Realizar auditorías periódicas y monitorear continuamente los sistemas para detectar y responder a incidentes de seguridad.
+* Plan de Respuesta a Incidentes: Desarrollamos un plan de respuesta para manejar incidentes de seguridad de manera eficiente. 
+
+Medidas a tomar: El usuario fuera de horario de trabajo no tendrá acceso a información sensible de la empresa. 
 En caso de que el usuario presente carpeta medica no tendrá acceso al uso de los programas cotidianos de trabajo.
 
 
